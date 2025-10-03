@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajos de la Asignatura</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>[Arquitectura de Software]</h1>
+        <a href="index.html">Volver al inicio</a>
+    </header>
+    <main id="contenedor-semanas">
+        </main>
+
+    <div id="file-viewer-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span>Vista Previa</span>
+                <button class="close-button">&times;</button>
+            </div>
+            <div class="modal-body">
+                <iframe id="file-iframe" src="about:blank"></iframe>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabaseClient.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
